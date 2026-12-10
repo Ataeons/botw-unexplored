@@ -18,6 +18,9 @@ Download ```botw-unexplored.nro``` from the [releases](https://github.com/lud99/
 * Tap a korok to see a guide on how to find it. You can press B to manually mark it as complete. This is useful if you're using the app while playing BotW, as the app won't be able to load your latest savefile in that case. The koroks you've marked as found will be removed once the savefile is able to be loaded it again, so don't worry if you wrongly marked a korok as found.
 
 ## Version History
+### 2.0.1
+* Rebuilt against the latest homebrew ABI (FW 21.0.0+) with libnx 4.10.0+
+* Fixed the build on current devkitPro toolchains
 
 ### 2.0
 * Added Shrines (+ DLC if it's present), Taluses, Hinoxes and Moldugas.
